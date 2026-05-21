@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+
+    android:clipChildren="false"
+    android:clipToPadding="false">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="20dp"
+
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+
+            <ImageView
+                android:id="@+id/topLogo"
+                android:layout_width="wrap_content"
+                android:layout_height="180dp"
+                android:layout_marginBottom="05dp"
+                android:src="@drawable/game_learn"
+                android:scaleType="centerInside" />
+
+            <!-- ১. যোগ বাটন -->
+            <LinearLayout
+                android:id="@+id/btnAddition"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:background="@drawable/button_color"
+                android:elevation="8dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="15dp"
+                android:clickable="true"
+                android:focusable="true">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="+"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+
+                    android:textColor="#050505"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="যোগ"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="#050505"/>
+            </LinearLayout>
+
+            <!-- ২. বিয়োগ বাটন -->
+            <LinearLayout
+                android:id="@+id/btnSubtraction"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:background="@drawable/button_color"
+                android:elevation="8dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="-"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="#050505"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="বিয়োগ"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="#050505"/>
+            </LinearLayout>
+
+            <!-- ৩. গুন বাটন -->
+            <LinearLayout
+                android:id="@+id/btnMultiplication"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:background="@drawable/button_color"
+                android:elevation="8dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="×"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="#050505"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="গুন"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="#050505"/>
+            </LinearLayout>
+
+            <!-- ৪. ভাগ বাটন (আপনার নতুন সংযোজন) -->
+            <LinearLayout
+                android:id="@+id/btnDivision"
+                android:layout_width="match_parent"
+                android:layout_height="110dp"
+                android:background="@drawable/button_color"
+                android:elevation="8dp"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:layout_marginBottom="15dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="÷"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="#050505"/>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="ভাগ"
+                    android:textSize="30sp"
+                    android:textStyle="bold"
+                    android:textColor="#050505"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

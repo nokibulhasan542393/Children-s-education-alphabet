@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:fitsSystemWindows="true"
+        android:background="@color/white">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="#C9E9ED"
+            app:title="শিশু শিক্ষা"
+            app:navigationIcon="@drawable/ic_menu"
+            android:elevation="2dp" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:id="@+id/gridlayoutid"
+                    android:alignmentMode="alignMargins">
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/cardArabic"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/cardVowels"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/cardConsonants"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/cardNumbers"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/cardenglishletter"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/cardenglishnumber"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+                </GridLayout>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="20dp"
+                    app:cardCornerRadius="12dp"
+                    android:id="@+id/bangla_vowel"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="#E2FAFAFA">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <ImageView android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:scaleType="centerCrop"
+                            android:id="@+id/vowel_sentence"
+                            android:src="@drawable/bangla_vowel" />
+
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="12dp"
+                            android:text="স্বরবর্ণ দিয়ে শব্দ গঠন"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="#333333"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="20dp"
+                    app:cardCornerRadius="12dp"
+                    android:id="@+id/bangla_constraint"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="#E2FAFAFA">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical">
+
+                        <ImageView android:layout_width="match_parent"
+                            android:layout_height="200dp"
+                            android:scaleType="centerCrop"
+                            android:id="@+id/constraint_sentence"
+                            android:src="@drawable/bangla_vowel" />
+
+
+
+                        <TextView
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:padding="12dp"
+                            android:text="ব্যঞ্জনবর্ণ দিয়ে শব্দ গঠন"
+                            android:gravity="center"
+                            android:textSize="18sp"
+                            android:textStyle="bold"
+                            android:textColor="#333333"/>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <GridLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="2"
+                    android:id="@+id/secoundgridlayout"
+                    android:alignmentMode="alignMargins">
+
+                <include layout="@layout/item_card"
+                    android:id="@+id/cardgamemath"
+                    android:layout_width="0dp"
+                    android:layout_margin="8dp"
+
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1" />
+
+                <include layout="@layout/item_card"
+                    android:id="@+id/cradgameletter"
+                    android:layout_width="0dp"
+                    android:layout_margin="8dp"
+                    android:layout_height="wrap_content"
+                    android:layout_columnWeight="1" />
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/cardgamenumber"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/five_game"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/six_game"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+                    <include layout="@layout/item_card"
+                        android:id="@+id/seven_game"
+                        android:layout_width="0dp"
+                        android:layout_margin="8dp"
+                        android:layout_height="wrap_content"
+                        android:layout_columnWeight="1" />
+
+
+
+                </GridLayout>
+
+
+
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+
+    <!--
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/nav_view"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        app:menu="@menu/drawer_menu" />
+        -->
+
+
+
+
+</androidx.drawerlayout.widget.DrawerLayout>

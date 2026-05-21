@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://tools.android.com/tools"
+    xmlns:tools2="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    tools:context=".Seven_Game"
+    android:background="@drawable/seven_game_background"
+    tools:ignore="MissingDefaultResource"
+    tools2:ignore="MissingDefaultResource">
+
+    <!-- ========================================== -->
+    <!-- ১. উপরের অংশ: গাণিতিক সমীকরণ এলাকা (Equation Zone) -->
+    <!-- ========================================== -->
+    <LinearLayout
+        android:id="@+id/equationContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/interactionArea"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="spread">
+
+        <!-- প্রথম সংখ্যা কার্ড -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="110dp"
+            android:layout_height="90dp"
+            android:layout_margin="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="#FFFFFF">
+            <TextView
+                android:id="@+id/txtFirstNumber"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="৫"
+                android:textColor="#388E3C"
+                android:textSize="56sp"
+                android:textStyle="bold" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- যোগ চিহ্ন -->
+        <ImageView
+            android:id="@+id/imgOperator"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Plus Operator"
+            app:tint="#5C6BC0"
+            app:srcCompat="@drawable/ic_plus" />
+
+        <!-- দ্বিতীয় সংখ্যা কার্ড -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="110dp"
+            android:layout_height="90dp"
+            android:layout_margin="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="6dp"
+            app:cardBackgroundColor="#FFFFFF">
+            <TextView
+                android:id="@+id/txtSecondNumber"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="৩"
+                android:textColor="#7B1FA2"
+                android:textSize="56sp"
+                android:textStyle="bold" />
+        </androidx.cardview.widget.CardView>
+
+        <!-- সমান চিহ্ন -->
+        <ImageView
+            android:id="@+id/imgEquals"
+            android:layout_width="50dp"
+            android:layout_height="40dp"
+            android:layout_margin="8dp"
+            android:contentDescription="Equals Sign"
+            app:tint="#5C6BC0"
+            app:srcCompat="@drawable/ic_equals" />
+
+        <!-- উত্তর ড্রপ জোন কার্ড -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="110dp"
+            android:layout_height="90dp"
+            android:layout_margin="10dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#D1EAF5">
+            <TextView
+                android:id="@+id/txtAnswerDropZone"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center"
+                android:text="?"
+                android:textColor="#757575"
+                android:textSize="56sp"
+                android:textStyle="bold" />
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+
+    <!-- ========================================== -->
+    <!-- ২. মাঝখানের অংশ: ইন্টারঅ্যাক্টিভ বল কাউন্টিং এরিয়া -->
+    <!-- ========================================== -->
+    <LinearLayout
+        android:id="@+id/interactionArea"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:background="@drawable/counting_area_bg"
+        android:padding="5dp"
+        app:layout_constraintBottom_toTopOf="@+id/optionsContainer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/equationContainer">
+
+        <!-- প্রথম সংখ্যার বলের কন্টেইনার -->
+        <GridLayout
+            android:id="@+id/containerFirstBalls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:alignmentMode="alignBounds"
+            android:columnCount="5"
+            android:rowOrderPreserved="false"
+            android:useDefaultMargins="true">
+            <!-- জাভা কোড দ্বারা এখানে স্বয়ংক্রিয়ভাবে বল যুক্ত হবে -->
+        </GridLayout>
+
+        <!-- নিচের ছোট যোগ চিহ্ন -->
+        <ImageView
+            android:id="@+id/imgBottomOperator"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="12dp"
+            android:contentDescription="Bottom Operator"
+            android:alpha="0.6"
+            app:srcCompat="@drawable/ic_plus" />
+
+        <!-- দ্বিতীয় সংখ্যার বলের কন্টেইনার -->
+        <GridLayout
+            android:id="@+id/containerSecondBalls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="1dp"
+            android:alignmentMode="alignBounds"
+            android:columnCount="5"
+            android:rowOrderPreserved="false"
+            android:useDefaultMargins="true">
+            <!-- জাভা কোড দ্বারা এখানে স্বয়ংক্রিয়ভাবে বল যুক্ত হবে -->
+        </GridLayout>
+
+        <!-- নিচের সমান চিহ্ন -->
+        <ImageView
+            android:id="@+id/imgBottomEquals"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_margin="12dp"
+            android:contentDescription="Bottom Equals"
+            android:alpha="0.6"
+            app:srcCompat="@drawable/ic_equals" />
+
+        <!-- ✨ [সংশোধিত অংশ]: এখানে পুরোনো View বদলে জাভা কোডের সাথে মিল রেখে GridLayout দেওয়া হলো -->
+        <GridLayout
+            android:id="@+id/containerCorrectBalls"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="5dp"
+            android:alignmentMode="alignBounds"
+            android:columnCount="5"
+            android:rowOrderPreserved="false"
+            android:useDefaultMargins="true"
+            android:background="@drawable/dashed_placeholder"
+            android:alpha="1.0">
+            <!-- সঠিক উত্তর দেওয়ার পর জাভা কোড এখানে বল জেনারেট করবে -->
+        </GridLayout>
+    </LinearLayout>
+
+    <!-- ========================================== -->
+    <!-- ৩. নিচের অংশ: ৪টি উত্তরের অপশন (Option Buttons) -->
+    <!-- ========================================== -->
+    <LinearLayout
+        android:id="@+id/optionsContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/interactionArea">
+
+        <!-- অপশন ১ -->
+        <TextView
+            android:id="@+id/btnOption1"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="16dp"
+            android:background="@drawable/circle_option_bg"
+            android:elevation="6dp"
+            android:gravity="center"
+            android:text="৬"
+            android:textColor="#1E88E5"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- অপশন ২ -->
+        <TextView
+            android:id="@+id/btnOption2"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="16dp"
+            android:background="@drawable/circle_option_bg"
+            android:elevation="6dp"
+            android:gravity="center"
+            android:text="৭"
+            android:textColor="#F57C00"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- অপশন ৩ -->
+        <TextView
+            android:id="@+id/btnOption3"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="16dp"
+            android:background="@drawable/circle_option_bg"
+            android:elevation="6dp"
+            android:gravity="center"
+            android:text="৮"
+            android:textColor="#388E3C"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <!-- অপশন ৪ -->
+        <TextView
+            android:id="@+id/btnOption4"
+            android:layout_width="70dp"
+            android:layout_height="70dp"
+            android:layout_margin="16dp"
+            android:background="@drawable/circle_option_bg"
+            android:elevation="6dp"
+            android:gravity="center"
+            android:text="৯"
+            android:textColor="#D81B60"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

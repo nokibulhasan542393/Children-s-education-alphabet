@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/four_image_background"> <!-- আপনার নীল আকাশের ব্যাকগ্রাউন্ড ছবি -->
+    <!-- এই FrameLayout-এর ভেতরেই জাভা কোড দিয়ে বেলুনগুলো তৈরি করা হবে -->
+    <FrameLayout
+        android:id="@+id/balloonContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- গেম শেষে পুরস্কার দেখানোর লেয়ার (এটিও শুরুতে লুকানো থাকবে) -->
+    <!-- মূল লেআউটের একদম নিচে এটি রাখুন -->
+    <!-- গেম শেষে সেলিব্রেশন লেয়ার -->
+    <FrameLayout
+        android:id="@+id/llCelebration"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/four_image_background"
+    android:visibility="gone"
+
+    android:clickable="true"
+    android:focusable="true">
+
+    <ImageView
+        android:id="@+id/ivPrize"
+        android:layout_width="300dp"
+        android:layout_height="300dp"
+        android:layout_gravity="center"
+        android:src="@drawable/five_game_tofi" /> <!-- শুধুমাত্র টফিটি দেখা যাবে -->
+
+</FrameLayout>
+</RelativeLayout>

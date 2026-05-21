@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:background="@drawable/secound_image_background"
+    tools:context=".final_third_game">
+   >
+    <FrameLayout
+        android:id="@+id/targetBoardContainer"
+        android:layout_width="250dp"
+        android:layout_height="186dp"
+        android:layout_margin="10dp"
+        android:background="@drawable/target_board_base"
+        android:padding="0dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/btn_repeat"
+        app:layout_constraintVertical_chainStyle="packed">
+
+        <TextView
+            android:id="@+id/tvTargetLetter"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:text="ঢ়"
+            android:textColor="#F5F5F5"
+            android:textSize="130sp"
+            android:textAlignment="center"
+            android:textStyle="bold"
+            android:shadowColor="#000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:layout_marginBottom="10dp"
+            android:shadowRadius="3"
+            tools:ignore="RtlCompat" />
+    </FrameLayout>
+
+    <ImageButton
+        android:id="@+id/btn_repeat"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginRight="40dp"
+        android:background="@drawable/circle_blue_border"
+        android:src="@drawable/ic_music_note"
+        app:layout_constraintTop_toBottomOf="@+id/targetBoardContainer"
+        app:layout_constraintStart_toStartOf="@+id/targetBoardContainer"
+        app:layout_constraintEnd_toStartOf="@+id/btn_share"
+        app:layout_constraintHorizontal_chainStyle="packed" />
+
+    <ImageButton
+        android:id="@+id/btn_share"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:layout_marginStart="16dp"
+        android:background="@drawable/circle_blue_border"
+        android:src="@drawable/ic_share"
+        app:layout_constraintTop_toTopOf="@+id/btn_repeat"
+        app:layout_constraintStart_toEndOf="@+id/btn_repeat"
+        app:layout_constraintEnd_toEndOf="@+id/targetBoardContainer" />
+
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/bubbleGrid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:columnCount="3"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/targetBoardContainer"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <FrameLayout android:layout_margin="12dp"
+            android:background="@drawable/bubble_red"
+            android:id="@+id/bubble_red_container"
+            android:layout_width="100dp"
+            android:layout_height="100dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="অ"
+                android:textColor="#0F0D0D"
+                android:textSize="60sp"
+                android:textStyle="bold"
+                 android:id="@+id/txt_1"
+                android:shadowColor="#000000"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowRadius="3" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_margin="12dp"
+            android:id="@+id/bubble_blue_container"
+            android:background="@drawable/bubble_blue"
+            android:layout_width="100dp"
+            android:layout_height="100dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="আ"
+                android:id="@+id/txt_2"
+                android:textColor="#0F0D0D"
+                android:textSize="60sp"
+                android:textStyle="bold"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowColor="#000000"
+                android:shadowRadius="3" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_margin="12dp"
+            android:id="@+id/bubble_green_container"
+            android:background="@drawable/bubble_green"
+            android:layout_width="100dp"
+            android:layout_height="100dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="ই"
+                android:id="@+id/txt_3"
+                android:textColor="#0F0D0D"
+                android:textSize="60sp"
+                android:textStyle="bold"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowColor="#000000"
+                android:shadowRadius="3" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_margin="12dp"
+            android:id="@+id/bubble_yellow_container"
+            android:background="@drawable/bubble_yellow"
+            android:layout_width="100dp"
+            android:layout_height="100dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="ঈ"
+                android:id="@+id/txt_4"
+                android:textColor="#0F0D0D"
+                android:textSize="60sp"
+                android:textStyle="bold"
+                android:shadowDx="2"
+                android:shadowColor="#000000"
+                android:shadowDy="2"
+                android:shadowRadius="3" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_margin="12dp"
+            android:id="@+id/bubble_orange_container"
+            android:background="@drawable/bubble_orange"
+            android:layout_width="100dp"
+            android:layout_height="100dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="উ"
+                android:id="@+id/txt_5"
+                android:textColor="#0F0D0D"
+                android:textSize="60sp"
+                android:textStyle="bold"
+                android:shadowDx="2"
+                android:shadowDy="2"
+                android:shadowColor="#000000"
+                android:shadowRadius="3" />
+        </FrameLayout>
+
+        <FrameLayout
+            android:layout_margin="12dp"
+            android:background="@drawable/bubble_purple"
+            android:layout_width="100dp"
+            android:id="@+id/bubble_purple_container"
+            android:layout_height="100dp">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:text="ঊ"
+                android:id="@+id/txt_6"
+                android:textColor="#0F0D0D"
+                android:textSize="60sp"
+                android:textStyle="bold"
+                android:shadowDx="2"
+                android:shadowColor="#000000"
+                android:shadowDy="2"
+                android:shadowRadius="3" />
+        </FrameLayout>
+
+    </androidx.gridlayout.widget.GridLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

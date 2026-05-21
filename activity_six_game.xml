@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://tools.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:clipChildren="false"
+    android:background="@drawable/six_game_background"
+    android:clipToPadding="false"
+    tools:context=".Six_Game">
+
+
+
+    <ProgressBar
+        android:id="@+id/gameProgressBar"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="0dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginEnd="32dp"
+        android:max="100"
+        android:progress="100"
+        android:progressDrawable="@android:drawable/progress_horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+
+    <FrameLayout
+        android:id="@+id/layoutBalloon1"
+        android:layout_width="140dp"
+        android:layout_height="170dp"
+
+        android:layout_marginTop="24dp"
+
+        app:layout_constraintEnd_toStartOf="@+id/layoutBalloon2"
+
+        app:layout_constraintHorizontal_bias="0.5"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@+id/gameProgressBar">
+
+
+
+        <ImageView
+
+            android:id="@+id/balloon1"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:src="@drawable/ic_balloon_blue"
+
+            android:scaleType="fitCenter"
+
+            android:importantForAccessibility="no" />
+
+
+
+        <TextView
+
+            android:id="@+id/tvBalloon1Text"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center"
+
+            android:layout_marginBottom="25dp"
+
+            android:text="১০"
+
+            android:textColor="@android:color/white"
+
+            android:textSize="36sp"
+
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+
+
+    <FrameLayout
+
+        android:id="@+id/layoutBalloon2"
+
+        android:layout_width="140dp"
+
+        android:layout_height="170dp"
+
+        android:layout_marginTop="24dp"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintHorizontal_bias="0.5"
+
+        app:layout_constraintStart_toEndOf="@+id/layoutBalloon1"
+
+        app:layout_constraintTop_toBottomOf="@+id/gameProgressBar">
+
+
+
+        <ImageView
+
+            android:id="@+id/balloon2"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:src="@drawable/ic_balloon_orange"
+
+            android:scaleType="fitCenter"
+
+            android:importantForAccessibility="no" />
+
+
+
+        <TextView
+
+            android:id="@+id/tvBalloon2Text"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center"
+
+            android:layout_marginBottom="25dp"
+
+            android:text="২৫"
+
+            android:textColor="@android:color/white"
+
+            android:textSize="36sp"
+
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+
+
+    <FrameLayout
+
+        android:id="@+id/layoutBalloon3"
+
+        android:layout_width="140dp"
+
+        android:layout_height="170dp"
+
+        android:layout_marginTop="16dp"
+
+        app:layout_constraintEnd_toStartOf="@+id/layoutBalloon4"
+
+        app:layout_constraintHorizontal_bias="0.5"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@+id/layoutBalloon1">
+
+
+
+        <ImageView
+
+            android:id="@+id/balloon3"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:src="@drawable/ic_balloon_purple"
+
+            android:scaleType="fitCenter"
+
+            android:importantForAccessibility="no" />
+
+
+
+        <TextView
+
+            android:id="@+id/tvBalloon3Text"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center"
+
+            android:layout_marginBottom="25dp"
+
+            android:text="৭"
+
+            android:textColor="@android:color/white"
+
+            android:textSize="36sp"
+
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+
+
+    <FrameLayout
+
+        android:id="@+id/layoutBalloon4"
+
+        android:layout_width="140dp"
+
+        android:layout_height="170dp"
+
+        android:layout_marginTop="16dp"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintHorizontal_bias="0.5"
+
+        app:layout_constraintStart_toEndOf="@+id/layoutBalloon3"
+
+        app:layout_constraintTop_toBottomOf="@+id/layoutBalloon2">
+
+
+
+        <ImageView
+
+            android:id="@+id/balloon4"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:src="@drawable/ic_balloon_yellow"
+
+            android:scaleType="fitCenter"
+
+            android:importantForAccessibility="no" />
+
+
+
+        <TextView
+
+            android:id="@+id/tvBalloon4Text"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center"
+
+            android:layout_marginBottom="25dp"
+
+            android:text="১৫"
+
+            android:textColor="@android:color/white"
+
+            android:textSize="36sp"
+
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+
+
+    <FrameLayout
+
+        android:id="@+id/layoutBalloon5"
+
+        android:layout_width="140dp"
+
+        android:layout_height="170dp"
+
+        android:layout_marginTop="16dp"
+
+        app:layout_constraintEnd_toStartOf="@+id/layoutBalloon6"
+
+        app:layout_constraintHorizontal_bias="0.5"
+
+        app:layout_constraintStart_toStartOf="parent"
+
+        app:layout_constraintTop_toBottomOf="@+id/layoutBalloon3">
+
+
+
+        <!-- ফিক্সড: ic_ballon_five থেকে পরিবর্তন করে সঠিক স্পেলিং ic_balloon_five করা হয়েছে -->
+
+        <ImageView
+
+            android:id="@+id/balloon5"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:src="@drawable/ic_balloon_five"
+
+            android:scaleType="fitCenter"
+
+            android:importantForAccessibility="no" />
+
+
+
+        <TextView
+
+            android:id="@+id/tvBalloon5Text"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center"
+
+            android:layout_marginBottom="25dp"
+
+            android:text="৪০"
+
+            android:textColor="@android:color/white"
+
+            android:textSize="36sp"
+
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+
+
+    <FrameLayout
+
+        android:id="@+id/layoutBalloon6"
+
+        android:layout_width="140dp"
+
+        android:layout_height="170dp"
+
+        android:layout_marginTop="16dp"
+
+        app:layout_constraintEnd_toEndOf="parent"
+
+        app:layout_constraintHorizontal_bias="0.5"
+
+        app:layout_constraintStart_toEndOf="@+id/layoutBalloon5"
+
+        app:layout_constraintTop_toBottomOf="@+id/layoutBalloon4">
+
+
+
+        <ImageView
+
+            android:id="@+id/balloon6"
+
+            android:layout_width="match_parent"
+
+            android:layout_height="match_parent"
+
+            android:src="@drawable/ic_balloon_six"
+
+            android:scaleType="fitCenter"
+
+            android:importantForAccessibility="no" />
+
+
+
+        <TextView
+
+            android:id="@+id/tvBalloon6Text"
+
+            android:layout_width="wrap_content"
+
+            android:layout_height="wrap_content"
+
+            android:layout_gravity="center"
+
+            android:layout_marginBottom="25dp"
+
+            android:text="২"
+
+            android:textColor="@android:color/white"
+
+            android:textSize="36sp"
+
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+
+
+    <!-- ফিক্সড: মেমোরি রেন্ডারিং ইস্যু এড়াতে অব্যবহৃত KonfettiView রিমুভ করা হয়েছে -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
